@@ -11,5 +11,6 @@
 |---|---|---|
 | 01 | [SplitLink 分帳連結](https://weeklyship-ai.github.io/splitlink/)（[原始碼](https://github.com/weeklyship-ai/splitlink)） | 一條連結就能分帳：免註冊、離線合併、自動算出最少轉帳 |
 | 02 | [請假 CP 值 連假規劃](https://weeklyship-ai.github.io/leaveplan/)（[原始碼](https://github.com/weeklyship-ai/leaveplan)） | 輸入特休天數，算出 2027 年怎麼請連假最划算：請 5 天連休 16 天 |
+| 03 | [份量換算 食譜縮放](https://weeklyship-ai.github.io/recipe-scale/)（[原始碼](https://github.com/weeklyship-ai/recipe-scale)） | 貼上食譜，人數一改全部換好：看得懂台斤、兩、大匙，免註冊 |
 
 💡 想要什麼工具？在任一個 repo 開 issue 許願，下週可能就是它。
