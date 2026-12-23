@@ -13,5 +13,6 @@
 | 02 | [請假 CP 值 連假規劃](https://weeklyship-ai.github.io/leaveplan/)（[原始碼](https://github.com/weeklyship-ai/leaveplan)） | 輸入特休天數，算出 2027 年怎麼請連假最划算：請 5 天連休 16 天 |
 | 03 | [份量換算 食譜縮放](https://weeklyship-ai.github.io/recipe-scale/)（[原始碼](https://github.com/weeklyship-ai/recipe-scale)） | 貼上食譜，人數一改全部換好：看得懂台斤、兩、大匙，免註冊 |
 | 04 | [尾牙抽獎機](https://weeklyship-ai.github.io/lucky-draw/)（[原始碼](https://github.com/weeklyship-ai/lucky-draw)） | 名單貼上就能抽：投影大螢幕、沒到場重抽、匯出得獎名單，會場沒網路也能用 |
+| 05 | [證件照排版](https://weeklyship-ai.github.io/idphoto/)（[原始碼](https://github.com/weeklyship-ai/idphoto)） | 一張 4×6 印 8 張 2 吋照：標出頭頂和下巴就自動裁好，照片不上傳 |
 
 💡 想要什麼工具？在任一個 repo 開 issue 許願，下週可能就是它。
